@@ -14,6 +14,7 @@ An end-to-end Data Science project analyzing **20,000+ road accident records** i
     - **Classification**: Predicting Accident Severity (Minor/Moderate/Severe) with Random Forest.
 - **Inferential Statistics**: Statistical hypothesis testing (T-tests) to validate safety trends.
 - **Advanced Visualization**: 10+ professional analytical plots including AUC-ROC curves, Interaction Heatmaps, and Sampling Distributions.
+- **Interactive Streamlit UI**: A live web application to browse analysis and predict accident severity in real-time.
 - **Interactive Dashboard**: A comprehensive Power BI dashboard for real-time safety monitoring.
 
 ## 📁 Project Structure
