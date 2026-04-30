@@ -92,5 +92,4 @@ elif page == "Predict Severity":
         else:
             st.success("Prediction: **MINOR ACCIDENT RISK**")
 
-st.sidebar.markdown("---")
-st.sidebar.write("Developed by Vaishnavi")
+# --- END OF APP ---
